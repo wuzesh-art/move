@@ -29,3 +29,6 @@ next-env.d.ts
 
 # client installers (kept locally, never committed)
 /client/
+
+.vercel
+.env*
