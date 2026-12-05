@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import HowItWorks from "@/components/HowItWorks";
 import FeatureGrid from "@/components/FeatureGrid";
@@ -9,6 +10,10 @@ import CtaBanner from "@/components/CtaBanner";
 import Footer from "@/components/Footer";
 import { SITE_URL, SITE_NAME } from "@/lib/site";
 import { faqs } from "@/lib/faq";
+
+export const metadata: Metadata = {
+  alternates: { canonical: `${SITE_URL}/` },
+};
 
 const webApplicationJsonLd = {
   "@context": "https://schema.org",
