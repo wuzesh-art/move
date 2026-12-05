@@ -5,7 +5,7 @@ date: "2026-12-04"
 keywords: ["how to transfer whatsapp from android to iphone", "transfer whatsapp from android to iphone", "move whatsapp chats android to iphone", "whatsapp android to iphone"]
 faqs:
   - q: "Can I transfer WhatsApp from Android to iPhone without a factory reset?"
-    a: "Yes — with a desktop transfer tool. It reads the chats from your Android over USB and writes them into WhatsApp on the iPhone, even one that's already set up. Move to iOS, the official option, always requires erasing the iPhone."
+    a: "Yes — with a desktop transfer tool. It reads the latest local backup from your Android and writes the chats into WhatsApp on the iPhone, even one that's already set up. Move to iOS, the official option, always requires erasing the iPhone."
   - q: "Does Move to iOS transfer WhatsApp Business chats?"
     a: "Support has been rolled out in recent versions, but it varies. If WhatsApp Business doesn't appear in the Move to iOS transfer list, use a desktop transfer tool — Business chats are its strongest use case."
   - q: "Can I just restore my Google Drive backup on the iPhone?"
@@ -14,7 +14,7 @@ faqs:
     a: "Call logs never transfer, and disappearing messages that already expired are gone. Peer-to-peer payments history and some Business metadata may also be left behind depending on the method."
 ---
 
-**TL;DR:** You have three real options. **Move to iOS** is free and official but forces a factory reset and works only during new-iPhone setup. A **desktop transfer tool** moves chats directly phone-to-phone — no reset, works on an already-set-up iPhone, and it's the only solid option for WhatsApp Business. **Restoring a Google Drive backup** is possible only through desktop software, since iPhone WhatsApp can't read Drive at all.
+**TL;DR:** You have three real options. **Move to iOS** is free and official but forces a factory reset and works only during new-iPhone setup. A **desktop transfer tool** moves chats phone-to-phone — no reset, works on an already-set-up iPhone, and it's the only solid option for WhatsApp Business. **Restoring a Google Drive backup** is possible only through desktop software, since iPhone WhatsApp can't read Drive at all.
 
 ## First, a Direction-Accuracy Check
 
@@ -30,13 +30,18 @@ If your iPhone is already configured and you don't want to erase it, Move to iOS
 
 ## Option 1: Direct Transfer With a Desktop Tool (No Reset)
 
-This is the path most switchers actually want. A Windows app reads your chats straight from the Android and writes them into WhatsApp on the iPhone:
+This is the path most switchers actually want. A Windows app reads the WhatsApp backup on your Android, converts it, and writes the chats into WhatsApp on the iPhone. Here's how it runs with [Toolsxsi Move](/get), step by step:
 
-1. Install the transfer tool on your Windows PC — [Toolsxsi Move](/get) is free and built exactly for this.
-2. Connect the **Android** via USB and allow USB debugging when prompted; the tool reads your WhatsApp database.
-3. Connect the **iPhone**, tap Trust, and keep both attached.
-4. Start the transfer and wait — the time depends on chat volume and media size; tens of thousands of messages can take a while.
-5. Open WhatsApp on the iPhone and verify a few recent conversations before disconnecting anything.
+1. **Connect the Android.** Install the app on your Windows PC, plug the Android in over USB, and allow USB debugging when prompted. The app scans the phone for the latest complete WhatsApp backup — if you have multiple accounts, you pick the one to move.
+2. **Unlock the backup.** Copy the backup to your PC and enter its **64-digit backup key** when asked (that's the key WhatsApp showed when you enabled end-to-end encrypted backup). No key is needed for unencrypted backups, but most recent ones are encrypted.
+3. **Connect the iPhone.** Trust the computer. If the iPhone uses an encrypted computer backup, you'll enter that password too — the app uses it to do its job and then restores your setting.
+4. **Transfer.** The app pulls your media, converts the chat databases, and builds the iPhone restore package. How long it takes depends on chat and media volume — large libraries can run a while, and you can leave it working in the background.
+5. **Verify on the iPhone.** Open WhatsApp, verify your number, and check a few recent conversations before you disconnect anything.
+
+Two honest notes before you start:
+
+- **The target iPhone's existing WhatsApp data gets replaced.** If there's anything on the iPhone you want to keep, export or back it up first.
+- **You need a fairly recent backup on the Android.** If the newest backup is more than a couple of hours old, the app will ask you to refresh it — that takes a minute on the phone and saves you from losing recent messages.
 
 Why this wins for most people: no erasing the iPhone, no dependence on cloud backups, and it handles WhatsApp Business chats that Move to iOS often skips.
 
@@ -48,7 +53,7 @@ If you no longer have the Android, your chats survive only in the Google Drive b
 2. It downloads and decrypts the backup **locally on your PC**.
 3. Connect the iPhone, and the tool writes the restored history into WhatsApp.
 
-Two cautions: the backup belongs to your **phone number**, so WhatsApp on the iPhone must register the same one; and Drive keeps only the latest backup — don't let any device overwrite it before the restore is done. For the full mechanics, see our guide to [restoring a Google Drive WhatsApp backup to iPhone](/guides/restore-whatsapp-backup-from-google-drive-to-iphone).
+Two cautions: the backup belongs to your **phone number**, so WhatsApp on the iPhone must register the same one; and Drive keeps only the latest backup — don't let any device overwrite it before the restore is done. Note that Toolsxsi Move itself works from the phone or its local backup, not from Google Drive — for Drive-only recovery you'd need a tool that explicitly supports it. For the full mechanics, see our guide to [restoring a Google Drive WhatsApp backup to iPhone](/guides/restore-whatsapp-backup-from-google-drive-to-iphone).
 
 ## Option 3: Move to iOS (Official, Narrow Window)
 
@@ -68,13 +73,15 @@ Whatever you pick, WhatsApp leaves these behind:
 - **Already-expired disappearing messages.**
 - **Some Business metadata** and peer-to-peer payment history, depending on the method.
 
-Export anything critical (legal records, business conversations) as HTML/PDF **before** you switch, while the old phone is still in your hands.
+For conversations with legal or business value, use WhatsApp's built-in **Export Chat** feature (open the chat → ⋮ → More → Export Chat) while the old phone is still in your hands — or screenshot the key parts. Do this **before** you switch.
 
 ## If Something Goes Wrong
 
 - **Move to iOS can't find WhatsApp / stalls:** Android 11+ hides app data from other apps — restart both devices, update Move to iOS and WhatsApp, and use a cable.
+- **"Backup key doesn't match":** you're entering the key for a different backup. In WhatsApp on the Android, check Settings → Chats → Chat backup → End-to-end encrypted backup to confirm the key for the current backup.
 - **Transferred chats don't appear:** make sure the iPhone's WhatsApp registered the **same phone number**, and give the app a few minutes after first launch.
-- **Missing recent messages:** the transfer captures a point in time; anything sent on the Android *after* the read point won't be there. Re-transfer or accept the gap.
+- **Transfer interrupted mid-way:** desktop apps like Toolsxsi Move save task progress — reopen the app and resume instead of starting over.
+- **Missing recent messages:** the transfer captures the backup's point in time; anything sent on the Android *after* that backup won't be there. Refresh the backup and re-run.
 
 ## Frequently Asked Questions
 

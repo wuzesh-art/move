@@ -36,16 +36,18 @@ So "restore my Google Drive backup on the new iPhone" is officially a dead end. 
 
 ## Path 1: Direct Phone-to-Phone Transfer (Recommended If You Still Have the Android)
 
-Tools like [Toolsxsi Move](/get) run on a Windows PC, read the WhatsApp database directly from your Android over USB, and write the chats into WhatsApp on your iPhone — even one that's already set up. No factory reset, no cloud backup involved.
+Tools like [Toolsxsi Move](/get) run on a Windows PC, read the WhatsApp backup stored on your Android over USB, and write the chats into WhatsApp on your iPhone — even one that's already set up. No factory reset, no cloud backup involved.
 
 The general flow for any desktop transfer tool:
 
-1. Install the tool on your Windows PC and connect the Android phone (enable USB debugging when prompted).
-2. Back up or read the chats on the Android side.
-3. Connect the iPhone, trust the computer, and let the tool write the chats into WhatsApp.
+1. Install the tool on your Windows PC and connect the Android phone (enable USB debugging when prompted). The tool locates your latest local backup — if you have several accounts, you choose which one to move.
+2. Enter the backup's **64-digit key** if it's end-to-end encrypted (WhatsApp shows this key when you enable encrypted backups).
+3. Connect the iPhone, trust the computer, and let the tool build the restore package and write the chats into WhatsApp.
 4. Open WhatsApp on the iPhone and verify your chats are there.
 
-The whole point of this path: your Google Drive backup becomes irrelevant, because the chats travel directly. It's also the only path that handles WhatsApp Business chats reliably across platforms.
+One thing to know going in: the transfer **replaces** the WhatsApp data already on the target iPhone — it doesn't merge. If the iPhone has chats worth keeping, export them first.
+
+The whole point of this path: your Google Drive backup becomes irrelevant, because the chats travel directly from the phone. It's also the most reliable path for WhatsApp Business chats.
 
 ## Path 2: Restore the Google Drive Backup Itself (If the Android Is Gone)
 
@@ -60,6 +62,8 @@ If you've already sold or reset the Android phone, the Google Drive backup is yo
 
 - The backup is tied to your **phone number**. You can only restore it onto a WhatsApp registered with the same number.
 - Google Drive keeps roughly one current backup per app. Once your new phone creates its own backup under the same account, the old one gets overwritten. **Don't create a new backup on any device until the restore is done.**
+
+Note that Toolsxsi Move works from the connected phone or its local backup rather than from Google Drive, so for a Drive-only restore you'd need a recovery tool that explicitly supports Drive backups.
 
 ## Path 3: Move to iOS (Official, With Real Limitations)
 
@@ -82,9 +86,9 @@ Whatever path you pick, WhatsApp itself never migrates:
 
 - **Call logs** — incoming/outgoing call history never transfers.
 - **Disappearing messages** history that already expired.
-- **Archived-vs-blocked edge cases** — blocked contacts may reappear in your list.
+- **Blocked-contact edge cases** — blocked contacts may reappear in your list.
 
-If any of those matter to you, export them separately before switching (see our guide on [backing up WhatsApp chats properly](/guides/whatsapp-chat-backup)).
+If any of those matter to you, export them separately before switching (see our guide on [backing up WhatsApp chats properly](/guides/whatsapp-chat-backup), and use WhatsApp's Export Chat for anything legally sensitive).
 
 ## Frequently Asked Questions
 

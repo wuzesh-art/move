@@ -33,13 +33,18 @@ export const faqs: FaqItem[] = [
   {
     question: "Which phones are supported?",
     answer:
-      "Most Android phones running Android 8 or later and iPhones running iOS 15 or later. Windows 10/11 (64-bit) is required on the PC.",
+      "Most Android phones running Android 8 or later, and iPhones on recent iOS versions. Windows 10/11 (64-bit) is required on the PC.",
   },
   {
     question: "Where can I download it?",
     answer:
       "From our Download page: /get. The app is free; the installer is not code-signed yet, so Windows SmartScreen may show a warning on first run — this is normal for a small indie developer.",
     link: { href: "/get", text: "/get" },
+  },
+  {
+    question: "Will it merge with chats already on my new phone?",
+    answer:
+      "No. Migration replaces the WhatsApp data on the target phone rather than merging. If the new phone has chats worth keeping, export them with WhatsApp's built-in Export Chat before you start.",
   },
 ];
 
@@ -63,5 +68,15 @@ export const getFaqs: FaqItem[] = [
     question: "Does it support WhatsApp Business?",
     answer:
       "Yes. Business chats are transferred the same way as personal chats.",
+  },
+  {
+    question: "What do I need before transferring from Android to iPhone?",
+    answer:
+      "A recent local WhatsApp backup on the Android — the app checks it and walks you through refreshing it — plus the 64-digit backup key if your backup is end-to-end encrypted. Everything runs locally between your devices and your PC.",
+  },
+  {
+    question: "What if the transfer is interrupted?",
+    answer:
+      "The app saves task progress and can resume: for iPhone-to-Android it reuses a valid iPhone backup; for Android-to-iPhone it continues the final phone-side steps once the restore is confirmed.",
   },
 ];

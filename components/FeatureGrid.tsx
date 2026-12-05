@@ -1,8 +1,8 @@
 import {
   Smartphone,
   ArrowLeftRight,
-  HardDriveDownload,
-  FileText,
+  UserCheck,
+  RotateCcw,
   CloudOff,
   BadgeCheck,
 } from "lucide-react";
@@ -17,17 +17,20 @@ const features = [
   {
     icon: ArrowLeftRight,
     title: "iPhone to Android",
-    description: "Restore everything to your new Android phone.",
+    description:
+      "Move your chats, media, and call history to your new Android phone.",
   },
   {
-    icon: HardDriveDownload,
-    title: "Backup to Computer",
-    description: "Save a full local backup on your PC, free.",
+    icon: UserCheck,
+    title: "Pick Your Source Account",
+    description:
+      "Multiple WhatsApp numbers on one phone? Choose exactly which account to migrate.",
   },
   {
-    icon: FileText,
-    title: "Export HTML & PDF",
-    description: "Readable chat archives for records and evidence.",
+    icon: RotateCcw,
+    title: "Resume Interrupted Transfers",
+    description:
+      "Cable dropped or app closed mid-transfer? Pick the task back up where it stopped.",
   },
   {
     icon: CloudOff,
