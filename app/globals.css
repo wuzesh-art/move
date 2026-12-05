@@ -11,3 +11,82 @@
     @apply bg-white text-ink antialiased;
   }
 }
+
+@layer components {
+  .legal h2 {
+    @apply mt-8 text-xl font-semibold text-ink;
+  }
+
+  .legal p {
+    @apply mt-4 text-base text-muted;
+  }
+
+  .legal ul {
+    @apply mt-4 list-disc pl-6 text-base text-muted;
+  }
+
+  .legal li {
+    @apply mt-2;
+  }
+
+  .legal a {
+    @apply text-brand-blue underline underline-offset-2;
+  }
+
+  .markdown-body {
+    @apply text-base text-muted;
+  }
+
+  .markdown-body h2 {
+    @apply mt-8 text-2xl font-bold text-ink;
+  }
+
+  .markdown-body h3 {
+    @apply mt-6 text-xl font-semibold text-ink;
+  }
+
+  .markdown-body p {
+    @apply mt-4;
+  }
+
+  .markdown-body ul {
+    @apply mt-4 list-disc pl-6;
+  }
+
+  .markdown-body ol {
+    @apply mt-4 list-decimal pl-6;
+  }
+
+  .markdown-body li {
+    @apply mt-2;
+  }
+
+  .markdown-body a {
+    @apply text-brand-blue underline underline-offset-2;
+  }
+
+  .markdown-body table {
+    @apply mt-4 block overflow-x-auto;
+  }
+
+  .markdown-body th,
+  .markdown-body td {
+    @apply border border-line px-4 py-2 text-sm;
+  }
+
+  .markdown-body code {
+    @apply rounded bg-surface px-1 py-0.5 text-sm text-ink;
+  }
+
+  .markdown-body pre {
+    @apply mt-4 overflow-x-auto rounded-xl bg-ink p-4 text-sm;
+  }
+
+  .markdown-body pre code {
+    @apply bg-transparent p-0 text-white;
+  }
+
+  .markdown-body blockquote {
+    @apply mt-4 border-l-4 border-line pl-4 italic;
+  }
+}

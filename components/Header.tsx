@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 
 const navItems = [
-  { label: "Guides", href: "/#faq" },
+  { label: "Guides", href: "/guides" },
   { label: "Download", href: "/get" },
   { label: "FAQ", href: "#faq" },
 ];

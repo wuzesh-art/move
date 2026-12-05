@@ -55,7 +55,7 @@ export default function Home() {
         <HowItWorks />
         <FeatureGrid />
         <Compatibility />
-        <Faq />
+        <Faq items={faqs} />
         <CtaBanner />
       </main>
       <Footer />

@@ -14,6 +14,20 @@ export const metadata: Metadata = {
   description:
     "Free Windows app to transfer WhatsApp chats between Android and iPhone. No cloud backup, no factory reset. Download Toolsxsi Move.",
   applicationName: SITE_NAME,
+  openGraph: {
+    title: "Toolsxsi Move — Free WhatsApp Transfer for Android & iPhone",
+    description:
+      "Free Windows app to transfer WhatsApp chats between Android and iPhone. No cloud backup, no factory reset.",
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Toolsxsi Move — Free WhatsApp Transfer for Android & iPhone",
+    description:
+      "Free Windows app to transfer WhatsApp chats between Android and iPhone. No cloud backup, no factory reset.",
+  },
 };
 
 export default function RootLayout({

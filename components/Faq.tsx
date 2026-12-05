@@ -1,15 +1,38 @@
-import { faqs } from "@/lib/faq";
+import Link from "next/link";
+import type { FaqItem } from "@/lib/faq";
 
-export default function Faq() {
+export function renderAnswer(faq: FaqItem) {
+  if (!faq.link) return faq.answer;
+  const index = faq.answer.indexOf(faq.link.text);
+  if (index === -1) return faq.answer;
+  return (
+    <>
+      {faq.answer.slice(0, index)}
+      <Link
+        href={faq.link.href}
+        className="font-medium text-brand-blue underline underline-offset-2"
+      >
+        {faq.link.text}
+      </Link>
+      {faq.answer.slice(index + faq.link.text.length)}
+    </>
+  );
+}
+
+export default function Faq({
+  items,
+  heading = "Frequently asked questions",
+}: {
+  items: FaqItem[];
+  heading?: string;
+}) {
   return (
     <section id="faq" className="bg-white">
       <div className="mx-auto max-w-3xl px-4 py-24 sm:px-8">
-        <h2 className="text-center text-3xl font-bold text-ink">
-          Frequently asked questions
-        </h2>
+        <h2 className="text-center text-3xl font-bold text-ink">{heading}</h2>
 
         <div className="mt-12 flex flex-col gap-4">
-          {faqs.map((faq) => (
+          {items.map((faq) => (
             <details
               key={faq.question}
               className="group rounded-2xl border border-line bg-white p-6 shadow-sm"
@@ -20,7 +43,9 @@ export default function Faq() {
                   +
                 </span>
               </summary>
-              <p className="mt-4 text-base text-muted">{faq.answer}</p>
+              <p className="mt-4 text-base text-muted">
+                {renderAnswer(faq)}
+              </p>
             </details>
           ))}
         </div>
