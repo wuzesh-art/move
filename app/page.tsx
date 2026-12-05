@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import HowItWorks from "@/components/HowItWorks";
 import FeatureGrid from "@/components/FeatureGrid";
 import Compatibility from "@/components/Compatibility";
+import LatestGuides from "@/components/LatestGuides";
 import Faq from "@/components/Faq";
 import CtaBanner from "@/components/CtaBanner";
 import Footer from "@/components/Footer";
@@ -55,6 +56,7 @@ export default function Home() {
         <HowItWorks />
         <FeatureGrid />
         <Compatibility />
+        <LatestGuides />
         <Faq items={faqs} />
         <CtaBanner />
       </main>
