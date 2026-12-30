@@ -8,6 +8,7 @@ const LATEST_GUIDE_SLUGS = [
   "whatsapp-chat-backup",
   "how-to-transfer-whatsapp-from-android-to-iphone",
   "recover-deleted-whatsapp-messages-without-backup",
+  "how-to-log-out-of-whatsapp",
 ];
 
 function firstSentence(text: string): string {
