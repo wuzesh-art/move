@@ -65,7 +65,3 @@ Before changing phones, spend two minutes on this:
 ## If You're Switching Platforms
 
 Everything above assumes same-platform restore. If your new phone is a different platform — the classic Android-to-iPhone move — your cloud backup can't follow you. The official option is Move to iOS (factory reset, setup window only); the practical alternative is a desktop transfer tool that moves chats directly between the phones. We compare both in our [Android to iPhone transfer guide](/guides/how-to-transfer-whatsapp-from-android-to-iphone). If your real question is restoring a **Google Drive backup onto an iPhone**, read that guide first — the short answer is it's not possible natively.
-
-## Frequently Asked Questions
-
-The four most common backup questions — what's included, how often backups run, whether they're encrypted, and whether a backup helps when switching platforms — are answered in the FAQ block above.

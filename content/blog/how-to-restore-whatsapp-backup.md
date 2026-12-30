@@ -67,7 +67,3 @@ Work through this in order:
 ## Restore vs. Recover: Know the Difference
 
 Restoring works from a backup that **already exists**. If your real problem is "I deleted messages and I never had a backup," that's a different — and harder — situation. Read our [honest guide to recovering deleted WhatsApp messages without a backup](/guides/recover-deleted-whatsapp-messages-without-backup) before paying anyone for "recovery" software.
-
-## Frequently Asked Questions
-
-The FAQ block above answers the four restore questions we see most — including the "no backup found" causes and whether a restore can bring back deleted messages (it can't, if the deletion predates the backup).

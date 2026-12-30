@@ -74,7 +74,3 @@ We cover the exact steps in the [restore guide](/guides/how-to-restore-whatsapp-
 - Turn on automatic backups: daily, on Wi-Fi. See our [WhatsApp chat backup guide](/guides/whatsapp-chat-backup) for the settings that matter.
 - For conversations with legal or business value, use WhatsApp's built-in **Export Chat** (open the chat → ⋮ → More → Export Chat) today — the exported file survives everything, independent of backups.
 - "Delete for everyone" is not a safety net: recipients may have already seen, screenshotted, or quoted the message.
-
-## Frequently Asked Questions
-
-The FAQ block above covers the four questions this topic generates most: the iPhone reality, the Android local-copy exception, what recovery tools can truly do, and what "delete for everyone" does and doesn't erase.

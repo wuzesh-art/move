@@ -90,8 +90,4 @@ Whatever path you pick, WhatsApp itself never migrates:
 
 If any of those matter to you, export them separately before switching (see our guide on [backing up WhatsApp chats properly](/guides/whatsapp-chat-backup), and use WhatsApp's Export Chat for anything legally sensitive).
 
-## Frequently Asked Questions
-
-(See the FAQ section rendered below — same questions, expanded answers.)
-
 If you still have both phones, the fastest route is a direct transfer: download [Toolsxsi Move](/get) on your PC, connect both phones, and move everything in one sitting. If the Android is gone, protect that Google Drive backup from being overwritten until it's restored onto your iPhone.

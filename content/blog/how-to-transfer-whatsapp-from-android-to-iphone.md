@@ -82,7 +82,3 @@ For conversations with legal or business value, use WhatsApp's built-in **Export
 - **Transferred chats don't appear:** make sure the iPhone's WhatsApp registered the **same phone number**, and give the app a few minutes after first launch.
 - **Transfer interrupted mid-way:** desktop apps like Toolsxsi Move save task progress — reopen the app and resume instead of starting over.
 - **Missing recent messages:** the transfer captures the backup's point in time; anything sent on the Android *after* that backup won't be there. Refresh the backup and re-run.
-
-## Frequently Asked Questions
-
-The FAQ block above covers the four questions this topic generates most — the no-reset path, Business support, the Google Drive misconception, and what never transfers.
